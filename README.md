@@ -1,4 +1,4 @@
-# EXDownloader
+# EXDownloader | YouTube Downloader
 
 ![EXDownloader showcase](assets/exdownloader-showcase.webp)
 
